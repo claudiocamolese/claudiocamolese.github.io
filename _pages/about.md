@@ -26,7 +26,6 @@ redirect_from:
         <a href="https://github.com/claudiocamolese" target="_blank" rel="noopener noreferrer"><span class="icon icon-github" aria-hidden="true"></span>GitHub</a>
         <a href="https://www.linkedin.com/in/claudio-camolese" target="_blank" rel="noopener noreferrer"><span class="icon icon-linkedin" aria-hidden="true"></span>LinkedIn</a>
         <a href="mailto:claudiocamolese@gmail.com" id="mail-link"><span class="icon icon-email" aria-hidden="true"></span>Email</a>
-        <a href="{{ '/files/CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><span class="icon icon-file" aria-hidden="true"></span>Resume</a>
       </nav>
     </div>
   </div>
